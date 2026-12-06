@@ -9,7 +9,9 @@ function App() {
 
   return (
 <div>
-  hello im good girl
+  hello im bad girl
+  waste fellow
+  
 </div>
   )
 }
