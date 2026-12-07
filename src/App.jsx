@@ -11,7 +11,6 @@ function App() {
 <div>
   hello im bad girl
   waste fellow
-  buffalo
   
 </div>
   )
